@@ -1,0 +1,19 @@
+# Environment and tooling used for this lab
+# (not a Python dependency list — this is a networking/forensics exercise)
+
+# Virtualization
+- Type-2 hypervisor supporting host-only networking (e.g. VMware Workstation/Player, VirtualBox)
+
+# Protected host (server)
+- Kali Linux (rolling)
+- apache2
+- iptables / iptables-save
+- tshark (Wireshark CLI) — run with elevated privileges for live capture
+- coreutils (sha256sum) — evidence hashing
+
+# Traffic generator (client)
+- Windows 10/11
+- curl (bundled with modern Windows) or curl.exe
+
+# Optional
+- Wireshark (GUI) — for re-reading .pcapng evidence files
